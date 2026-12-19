@@ -1,15 +1,19 @@
 c_compiler:
 - vs2022
+c_compiler_version:
+- '2022'
 c_stdlib:
 - vs
 cfitsio:
-- 4.7.0
+- 4.8.0
 channel_sources:
 - conda-forge
 channel_targets:
 - conda-forge main
 cxx_compiler:
 - vs2022
+cxx_compiler_version:
+- '2022'
 fortran_compiler:
 - flang
 fortran_compiler_version:
